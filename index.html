@@ -18,6 +18,13 @@
   </header>
   <main>
     <section class="hero-banner" aria-labelledby="hero-title">
+      <svg class="hero-filter" width="0" height="0" aria-hidden="true" focusable="false">
+        <filter id="hero-warp" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency=".014 .023" numOctaves="2" seed="12" result="texture"/>
+          <feDisplacementMap in="SourceGraphic" in2="texture" scale="48" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </svg>
+      <div class="hero-cursor" aria-hidden="true"></div>
       <div class="hero shell">
         <div class="hero-copy">
           <h1 id="hero-title">Websites<br>that <em>move<span>.</span></em></h1>
@@ -25,7 +32,9 @@
           <a class="primary" href="#library">Explore the library</a>
         </div>
         <a class="feature" href="./sites/noctilux/dist/index.html" aria-label="Open the Noctilux demo">
-          <img src="./screenshots/noctilux.jpg" alt="A violet portal glowing at the end of Noctilux’s stone arcade" width="1440" height="900" fetchpriority="high">
+          <div class="feature-image">
+            <img src="./screenshots/noctilux.jpg" alt="A violet portal glowing at the end of Noctilux’s stone arcade" width="1440" height="900" fetchpriority="high">
+          </div>
           <div class="feature-caption"><span>Featured project</span><strong>Noctilux</strong><span class="feature-type">WebGL</span></div>
         </a>
       </div>
