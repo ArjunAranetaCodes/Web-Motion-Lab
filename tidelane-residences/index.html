@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore Tidelane, a fictional collection of coastal Sydney residences.">
+<title>Tidelane · Residences on the coast</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+<a class="logo" href="#top">Tidelane<span>.</span></a>
+<nav aria-label="Main navigation"><a href="#residences">Residences</a><a href="#plans">Floor plans</a><a href="#coast">Neighbourhood</a></nav>
+<a class="button button-outline" href="#contact">Private viewing</a>
+</header>
+<main id="top">
+<section class="story" aria-label="A tour of Tidelane">
+  <div class="stage">
+    <div class="scene coast-image"><div class="island-art" aria-hidden="true">
+  <div class="orbit-frame orbit-aerial"></div><div class="orbit-frame orbit-angle-one"></div><div class="orbit-frame orbit-angle-two"></div><div class="orbit-frame orbit-angle-three"></div><div class="orbit-frame orbit-angle-four"></div>
+</div></div><svg class="motion-filter" width="0" height="0" aria-hidden="true" focusable="false"><defs><filter id="orbit-smear" x="-10%" width="120%" y="-10%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur id="orbit-blur" stdDeviation="0 0" edgeMode="duplicate"/></filter><filter id="facade-smear" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feGaussianBlur id="facade-blur" stdDeviation="0 0" edgeMode="duplicate"/></filter></defs></svg><div class="scene wide-front-scene"><div class="wide-front-art"><div class="doorway"><span class="door-leaf door-left"></span><span class="door-leaf door-right"></span></div></div></div><div class="scene building-scene"><div class="building-art"><div class="doorway"><span class="door-leaf door-left"></span><span class="door-leaf door-right"></span></div></div></div><div class="scene reception-image"></div>
+    <div class="shade"></div><div class="scene-transition" aria-hidden="true"></div>
+    <div class="story-inner">
+      <p class="eyebrow">Sydney coast · Residential collection</p>
+      <h1>Where the land<br><em>meets the sea.</em></h1>
+      <p class="chapter-title" aria-hidden="true"></p>
+      <p class="chapter-copy">Oceanfront residences shaped by the shoreline.</p>
+      <a class="button button-light" href="#residences">Explore residences</a>
+    </div>
+    <div class="chapters" aria-label="Tour chapters"><button data-chapter="0" aria-current="step">Island</button><button data-chapter="1">Building</button><button data-chapter="2">Arrival</button><button data-chapter="3">Reception</button></div>
+    <div class="tour-bottom"><span>Scroll to explore</span><div class="progress"><i></i></div></div>
+  </div>
+</section>
+<section class="intro wrap reveal">
+  <div><p class="eyebrow">The collection</p><h2>A quieter kind<br>of coastal living.</h2></div>
+  <div><p class="lede">A collection of homes set above the water, with deep terraces, generous living spaces and a rooftop made for long afternoons.</p><dl class="stats"><div><dt><span data-count="48">48</span></dt><dd>Residences</dd></div><div><dt><span data-count="18">18</span></dt><dd>Levels</dd></div><div><dt><span data-count="3">3</span></dt><dd>Home types</dd></div></dl></div>
+</section>
+<section class="collection wrap" id="residences">
+  <div class="section-head reveal"><div><p class="eyebrow">Residences</p><h2>Find your place.</h2></div>
+  <div class="chips" aria-label="Filter residences"><button data-filter="all" aria-pressed="true">All homes</button><button data-filter="2" aria-pressed="false">2 bed</button><button data-filter="3" aria-pressed="false">3 bed</button><button data-filter="4" aria-pressed="false">Penthouse</button></div></div>
+  <div class="cards">
+    <article class="card reveal" data-type="2"><div class="card-photo home-image" role="img" aria-label="Living room with a sea-facing terrace"></div><div class="card-head"><h3>The Cove</h3><span>2 bed · 118 m²</span></div><button class="text-link" data-plan-go="2">Explore floor plan</button></article>
+    <article class="card reveal" data-type="3"><div class="card-photo tower-image" role="img" aria-label="Curved stone balconies"></div><div class="card-head"><h3>The Headland</h3><span>3 bed · 176 m²</span></div><button class="text-link" data-plan-go="3">Explore floor plan</button></article>
+    <article class="card reveal" data-type="4"><div class="card-photo pool-image" role="img" aria-label="Rooftop pool looking out across the bay"></div><div class="card-head"><h3>The Horizon</h3><span>4 bed · 284 m²</span></div><button class="text-link" data-plan-go="4">Explore floor plan</button></article>
+  </div>
+  <p class="sr-only" id="filter-status" aria-live="polite"></p>
+</section>
+<section class="plans" id="plans"><div class="wrap plan-grid">
+  <div><p class="eyebrow">Floor plans</p><h2>Room to breathe.</h2>
+  <div class="chips" aria-label="Select floor plan"><button data-plan="2" aria-pressed="true">2 bed</button><button data-plan="3" aria-pressed="false">3 bed</button><button data-plan="4" aria-pressed="false">Penthouse</button></div>
+  <div id="plan-details" aria-live="polite"><h3 id="plan-name">The Cove</h3><p id="plan-copy">118 m² · 2 bedrooms · 2 bathrooms</p></div>
+  <a class="button button-dark" href="#contact">Enquire about this plan</a></div>
+  <div class="blueprint"><svg id="drawing" viewBox="0 0 440 340" role="img" aria-label="Illustrative floor plan"></svg><span>Illustrative floor plan</span></div>
+</div></section>
+<section class="feature pool-image" id="amenities"><div class="wrap reveal"><p class="eyebrow">The rooftop</p><h2>Above it all.</h2><p>Swim at sunrise or watch the light change over the bay from the sheltered rooftop lounge.</p></div></section>
+<section class="wrap area" id="coast">
+  <div><p class="eyebrow">Neighbourhood</p><h2>Along the coast.</h2><p class="lede">Explore the places around Tidelane.</p><div class="places" aria-label="Select a nearby destination"><button data-place="0" aria-pressed="true">Shelter Beach <span>4 min walk</span></button><button data-place="1" aria-pressed="false">Headland Track <span>8 min walk</span></button><button data-place="2" aria-pressed="false">Village Marina <span>12 min walk</span></button></div></div>
+  <div class="map"><svg viewBox="0 0 520 340" role="img" aria-label="Illustrative map of Tidelane and its surroundings"><path class="land" d="M0 0H348C277 49 432 72 354 151S230 220 301 340H0Z"/><path class="road" d="M-15 114Q148 40 287 111T316 215Q282 270 192 350M142 0Q102 140 248 228L272 340"/><path id="map-route" d=""/><circle cx="222" cy="168" r="8" fill="#f4f1e8"/><circle id="map-marker" r="8"/><text x="235" y="192">Tidelane</text></svg><p id="place-caption" aria-live="polite"></p></div>
+</section>
+<section class="buying wrap" id="buying">
+  <div class="reveal"><p class="eyebrow">A guide to buying</p><h2>From first visit<br>to moving day.</h2></div>
+  <ol class="steps"><li class="reveal"><h3>Walk through.</h3><p>Tour the display residence and compare views, layouts and finishes.</p></li><li class="reveal"><h3>Choose a home.</h3><p>Review the plan and indicative availability with the sales team.</p></li><li class="reveal"><h3>Prepare for handover.</h3><p>Arrange your final inspection and get ready for move-in.</p></li></ol>
+</section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+  <div><p class="eyebrow">Private viewings</p><h2>Come closer.</h2><p>Choose a residence and prepare a viewing enquiry.</p><p class="demo-note">Tidelane is a fictional property showcase. The form previews your enquiry on this page.</p></div>
+  <form id="viewing"><label>Full name<input name="name" autocomplete="name" required></label><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Residence<select name="residence"><option>The Cove</option><option>The Headland</option><option>The Horizon</option></select></label><button class="button button-light">Preview enquiry</button><p id="form-status" role="status"></p></form>
+</div></section>
+</main>
+<footer class="wrap"><a class="logo" href="#top">Tidelane<span>.</span></a><span>Fictional development · Architectural imagery is illustrative</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

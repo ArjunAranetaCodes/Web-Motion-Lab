@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore a concept home designed around an open-air courtyard.">
+<title>Courtyard House — Plan & Section</title>
+<link rel="stylesheet" href="style.css">
+<script src="plan.js" defer></script>
+<script src="vendor/three.min.js" defer></script>
+<script src="house-textures.js" defer></script>
+<script src="house-3d.js" defer></script>
+</head>
+<body>
+<header class="top" id="top">
+<a class="brand" href="#top"><span>▧</span> PLAN &amp; SECTION</a>
+<nav aria-label="Main navigation"><a href="#plan">Floor plan</a><a href="#spaces">Spaces</a><a href="#notes">Design notes</a></nav>
+<a class="tag" href="#notes">CONCEPT STUDY</a>
+</header>
+<main>
+<section class="hero" id="plan" aria-labelledby="title">
+<div class="plan-stage">
+<div class="plan-heading">
+<p class="eyebrow"><i></i> RESIDENTIAL ARCHITECTURE</p>
+<h1 id="title">Courtyard House<span>.</span></h1>
+</div><figure class="drawing">
+<figcaption><span>GROUND FLOOR PLAN</span><span id="view-label">TOP VIEW</span></figcaption>
+<div class="plan-media"><svg id="blueprint" viewBox="0 0 700 520" role="img" aria-labelledby="plan-title plan-desc">
+<title id="plan-title">Courtyard House ground floor blueprint</title>
+<desc id="plan-desc">Three bedrooms flank a central courtyard, with living spaces, kitchen, dining and a covered entry along the south side.</desc>
+<defs><pattern id="courtyard-fill" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#82a598" opacity=".6"/></pattern></defs>
+<g id="details"></g><g id="walls"></g><g id="labels"></g>
+</svg>
+<canvas id="house-model" role="img" aria-label="Roofless 3D view of Courtyard House, showing the rooms and central garden" aria-hidden="true"></canvas>
+</div>
+<div class="drawing-footer"><span><b></b> OPEN-AIR COURTYARD</span><span>SCHEMATIC PLAN</span></div>
+</figure>
+<div class="plan-controls">
+<span id="scroll-hint">Explore the floor plan</span>
+<progress id="plan-progress" aria-label="3D reveal progress" value="0" max="1" hidden></progress>
+<button id="enter-house" type="button" hidden>Walk inside</button><a href="#spaces">Explore the rooms</a>
+</div>
+</div>
+</section>
+<section class="spaces" id="spaces" aria-labelledby="spaces-title">
+<p class="eyebrow"><i></i> THE FLOOR PLAN</p>
+<h2 id="spaces-title">A house in three parts.</h2>
+<div class="space-grid">
+<article><span>OUTSIDE</span><h3>The courtyard</h3><p>An open-air garden sits at the centre of the plan. The two side galleries connect the living spaces and bedrooms while keeping the garden in view.</p></article>
+<article><span>SHARED</span><h3>Living &amp; dining</h3><p>The living room sits on one side of the entry. An open kitchen and dining area sit on the other, with a long window looking out to the garden.</p></article>
+<article><span>PRIVATE</span><h3>The bedroom wings</h3><p>Two bedrooms share the west wing, with the primary bedroom and bath opposite. Each bedroom has a window on an outside wall.</p></article>
+</div>
+</section>
+<section class="notes" id="notes" aria-labelledby="notes-title">
+<p class="eyebrow"><i></i> DESIGN NOTES</p>
+<h2 id="notes-title">A garden you pass every day.</h2>
+<p>From the covered entry, the first view is straight through to the courtyard. The garden brings daylight into the middle of the house and gives the rooms around it a shared outlook.</p>
+<p class="meta">Illustrative architectural concept</p>
+</section>
+</main>
+<footer><span>PLAN &amp; SECTION</span><a href="#top">Back to top</a></footer>
+<dialog id="walkthrough" aria-labelledby="walk-title" aria-describedby="walk-help">
+<header class="walk-header">
+<h2 id="walk-title">Walk through Courtyard House</h2>
+<button type="button" id="exit-house" autofocus>Exit walkthrough</button>
+</header>
+<div id="walk-view" class="plan-media"></div>
+<div class="walk-footer">
+<p id="walk-help">Move with WASD or the arrow keys. Drag to look around, or turn with Q and E.</p>
+<div class="walk-pad" role="group" aria-label="Walking controls">
+<button type="button" data-walk="turnLeft" aria-label="Turn left">↶</button>
+<button type="button" data-walk="forward" aria-label="Walk forward">↑</button>
+<button type="button" data-walk="turnRight" aria-label="Turn right">↷</button>
+<button type="button" data-walk="left" aria-label="Step left">←</button>
+<button type="button" data-walk="back" aria-label="Walk backward">↓</button>
+<button type="button" data-walk="right" aria-label="Step right">→</button>
+</div>
+</div>
+</dialog>
+</body>
+</html>
+
+
+
+

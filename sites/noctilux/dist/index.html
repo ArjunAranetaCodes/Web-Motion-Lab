@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Noctilux, a three-part journey through a ruined observatory.">
+<title>Noctilux — The Hollow Passage</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+<div class="finish" aria-hidden="true"></div>
+<div id="whiteout" aria-hidden="true"></div>
+<header>
+  <div class="identity"><b aria-hidden="true">✧</b><span>NOCTILUX</span></div>
+  <button id="sound" type="button" aria-pressed="false">Sound <span>off</span></button>
+</header>
+<main class="story" aria-live="polite">
+  <p id="eyebrow">A journey into the dark</p>
+  <h1 id="title">The Hollow<br>Passage</h1>
+  <p id="story">The observatory fell silent long ago. Deep beneath it, a light still burns.</p>
+  <button id="advance" type="button">Begin the descent</button>
+</main>
+<footer>
+  <nav aria-label="Chapters">
+    <button data-chapter="0" type="button" aria-current="step"><span>01</span> Passage</button>
+    <button data-chapter="1" type="button"><span>02</span> Observatory</button>
+    <button data-chapter="2" type="button"><span>03</span> First light</button>
+    <button data-chapter="3" type="button"><span>04</span> Beacon</button>
+  </nav>
+  <span class="hint">Scroll to travel</span>
+</footer>
+<script type="module" src="./experience.mjs"></script>
+</body>
+</html>

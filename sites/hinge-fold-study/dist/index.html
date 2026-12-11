@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A scroll-driven WebGL study in four folding planes.">
+<title>Hinge — A study in four planes</title>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./motion.mjs"></script>
+</head>
+<body>
+<div class="journey">
+  <main class="viewport">
+    <header class="top">
+      <a class="wordmark" href="#" aria-label="Hinge, return to top"><span class="mark" aria-hidden="true"></span>HINGE<span class="period">.</span></a>
+      <span class="edition">INTERACTIVE STUDY</span>
+    </header>
+    <div class="composition">
+      <div class="intro">
+        <h1>Four planes.</h1>
+        <p>Scroll to fold the paper.</p>
+      </div>
+      <figure class="frame" aria-label="Four paper panels. The outer two fold back as you scroll.">
+        <div class="stage">
+          <div class="plane outer" data-plane="0"><span>01</span><small>FLANK</small></div>
+          <div class="plane" data-plane="1"><span>02</span><small>INNER</small></div>
+          <div class="plane" data-plane="2"><span>03</span><small>INNER</small></div>
+          <div class="plane outer" data-plane="3"><span>04</span><small>FLANK</small></div>
+        </div>
+      </figure>
+      <div class="track">
+        <span>UNFOLDED</span><progress aria-label="Fold progress" max="100" value="0"></progress><span>FOLDED</span>
+      </div>
+    </div>
+    <footer class="bottom">
+      <span>THREE.JS / WEBGL</span>
+      <button type="button" class="fold"><span class="fold-icon" aria-hidden="true"></span><span class="fold-label">Fold panels</span></button>
+    </footer>
+  </main>
+</div>
+</body>
+</html>

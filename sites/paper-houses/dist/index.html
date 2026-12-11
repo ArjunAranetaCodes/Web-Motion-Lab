@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191e17">
+  <meta name="description" content="Five crumpled sheets unfold to reveal five different architectural scenes.">
+  <title>Paper Houses</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="banner.js"></script>
+</head>
+<body>
+  <main class="sequence" id="top">
+    <section class="banner" aria-labelledby="title">
+      <img class="fallback" src="houses.jpg" alt="Three gabled houses in a coastal meadow">
+      <div class="stage"></div>
+      <header class="masthead">
+        <a href="#top"><span class="mark" aria-hidden="true"></span>Paper Houses</a>
+        <span class="masthead-note">Architecture in motion</span>
+        <button class="close-reveal" type="button" hidden>Close <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="intro">
+        <h1 id="title">Paper<br><em>Houses</em></h1>
+        <p>Click a paper or scroll to unfold.</p>
+      </div>
+      <footer class="controls">
+        <a class="action" href="#reveal"><span class="wheel" aria-hidden="true"></span><span class="action-label">Unfold</span></a>
+        <div class="meter" aria-hidden="true"><span></span></div>
+        <span class="percent" aria-hidden="true">0%</span>
+      </footer>
+    </section>
+    <div class="endpoint" id="reveal"></div>
+  </main>
+</body>
+</html>

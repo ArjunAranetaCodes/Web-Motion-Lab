@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore five outerwear silhouettes in an interactive 3D showroom.">
+<title>Outerform — Jacket Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./scene.js"></script>
+</head>
+<body>
+<header><a href="#top" class="brand"><span aria-hidden="true">◈</span> OUTERFORM</a><button class="details-trigger" id="details-toggle" type="button" aria-controls="jacket-panels" aria-expanded="false">Jacket details</button></header>
+<main id="top">
+
+<section class="stage" aria-label="Interactive jacket carousel">
+<div class="stage-copy"><p class="eyebrow">OUTERWEAR / VOL. 01</p><h1>JACKET<br>STUDY<span>.</span></h1></div>
+<div class="bottom-lines" aria-hidden="true">
+  <div class="bottom-lines-up"><span></span><span></span><span></span><span></span></div>
+  <div class="bottom-lines-down"><span></span><span></span><span></span></div>
+</div>
+<div id="viewport" aria-hidden="true"></div>
+<img id="focused-jacket" alt="" decoding="async">
+<div class="orbit" aria-hidden="true"></div>
+<div class="side-streak side-streak-left" aria-hidden="true"></div><div class="side-streak side-streak-right" aria-hidden="true"></div>
+<div class="product" aria-live="polite"><div class="product-identity"><p class="eyebrow" id="material"></p><h2 id="name"></h2></div><p id="description"></p></div>
+<div id="jacket-panels" inert>
+  <section class="jacket-panel jacket-panel-description" aria-labelledby="detail-name">
+    <p class="eyebrow" id="detail-material"></p>
+    <h2 id="detail-name" tabindex="-1"></h2>
+    <p id="detail-description"></p>
+  </section>
+  <section class="jacket-panel jacket-panel-cart" aria-labelledby="cart-title">
+    <div class="cart-heading"><h2 id="cart-title">Your cart</h2><button id="close-details" type="button" aria-label="Close jacket details">×</button></div>
+    <p id="cart-count">Cart is empty</p>
+    <button id="add-jacket" type="button">Add to cart</button>
+    <p id="cart-feedback" role="status"></p>
+  </section>
+</div>
+<p class="hint" id="hint">Scroll or click a jacket to explore</p>
+<div class="corner-title" aria-hidden="true">JACKET STUDY<span>.</span></div>
+<div class="control"><button id="prev" aria-label="Previous jacket">‹</button><span id="count"></span><button id="next" aria-label="Next jacket">›</button></div>
+</section>
+</main>
+<div id="cursor-effects" aria-hidden="true"><i></i><b></b></div>
+</body></html>
+
+
+
+
+
+
+
+

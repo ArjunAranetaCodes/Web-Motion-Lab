@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Kinetic Studio, a motion-led portfolio template.">
+  <title>Kinetic Studio — Digital in motion</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <header class="frame masthead">
+    <a class="wordmark" href="#top">kinetic<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#studies">Studies</a><a href="../../index.html">Draftroom</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero frame" aria-labelledby="headline">
+      <canvas id="ribbon" aria-hidden="true"></canvas>
+      <div class="hero-content">
+        <p class="label">INDEPENDENT MOTION STUDIO</p>
+        <h1 id="headline">Digital<br>in <em>motion.</em></h1>
+        <p class="intro">Motion identities and interactive experiences for the web.</p>
+        <a class="pill" href="#studies">Explore the studies</a>
+      </div>
+      <button class="motion-toggle" id="motion-toggle" type="button" hidden>Pause motion</button>
+    </section>
+    <section class="frame studies" id="studies" aria-labelledby="studies-title">
+      <div class="section-heading reveal"><h2 id="studies-title">Motion studies</h2><p>Two explorations in rhythm and form.</p></div>
+      <div class="study-grid">
+        <article class="reveal">
+          <div class="study-art pulse" aria-hidden="true"><div></div></div>
+          <div class="caption"><h3>Pulse</h3><p>Generative identity</p></div>
+        </article>
+        <article class="reveal">
+          <div class="study-art drift" aria-hidden="true"><div></div></div>
+          <div class="caption"><h3>Drift</h3><p>Spatial typography</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="frame footer"><span>Kinetic Studio</span><a href="#top">Back to top</a></footer>
+</body>
+</html>

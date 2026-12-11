@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f3e9">
+<meta name="description" content="An illustrated loop of faces, connected by a very big mouth.">
+<title>Mouthworld</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <a class="wordmark" href="./" aria-label="Mouthworld home"><span class="brand-mouth" aria-hidden="true"></span>MOUTHWORLD</a>
+  <button id="loop" class="loop" type="button" aria-pressed="false"><span aria-hidden="true">⟳</span> Auto play</button>
+</header>
+<main>
+  <div class="intro">
+    <div class="eyebrow"><span></span> AN INTERACTIVE CHARACTER LOOP</div>
+    <h1>Open wide<span>.</span></h1>
+    <p>Scroll to open a doorway to the next face.</p>
+  </div>
+  <section class="poster" aria-label="Interactive character sequence">
+    <button class="stage" id="stage" type="button" aria-label="Open Mango’s mouth">
+      <span class="stage-grid" aria-hidden="true"></span>
+      <span id="scene" aria-hidden="true"></span>
+      <span class="stage-label"><span class="stage-dot"></span><span id="world">THE MANGO WORLD</span></span>
+      <span class="index" id="index">01 / 03</span>
+      <span class="stage-foot"><span aria-hidden="true">✦</span> <span id="hint">SCROLL TO OPEN</span></span>
+      <span class="stage-corner" aria-hidden="true">✳</span>
+    </button>
+    <div class="controls">
+      <div class="identity" aria-live="polite"><span class="swatch" id="swatch"></span><div><strong id="name">Mango</strong><small id="kind">The curious cat</small></div></div>
+      <div class="steps" aria-label="Choose a character">
+        <button type="button" data-face="0" aria-label="Mango" aria-current="true"></button>
+        <button type="button" data-face="1" aria-label="Sprout"></button>
+        <button type="button" data-face="2" aria-label="Bubbles"></button>
+      </div>
+      <button class="next" id="next" type="button">Open mouth <span aria-hidden="true">✦</span></button>
+    </div>
+  </section>
+</main>
+<footer><span>THREE.JS / WEBGL</span><span>PRESS <kbd>SPACE</kbd> TO OPEN</span></footer>
+<div id="viewport-portal" aria-hidden="true"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
+
+

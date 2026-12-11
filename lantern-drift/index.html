@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Drift</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="phaser.min.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand"><div class="mark" aria-hidden="true">✦</div><h1>Lantern Drift</h1></div>
+    <div class="header-controls">
+      <button id="sound" class="quiet" aria-label="Sound" aria-pressed="true">Sound on</button>
+      <button id="pause" class="quiet" aria-pressed="false">Pause field</button>
+    </div>
+  </header>
+  <section class="field" aria-label="Drift field">
+    <div id="field"></div>
+    <div class="field-head"><span><i></i> <span id="field-status">The tidal garden</span></span><span id="count"></span></div>
+    <div class="field-foot" id="field-tip">Tap to redirect the lead wisp</div>
+    <p id="load-error" hidden>Phaser could not load. Keep phaser.min.js in the game folder and reload.</p>
+  </section>
+  <section class="console" aria-label="Light and upgrades">
+    <div class="ledger">
+      <div><span class="label">STORED LIGHT</span><strong id="bank">24</strong></div>
+      <div><span class="label">AWAITING HARVEST</span><strong id="pending">0</strong></div>
+      <button id="collect">Harvest light</button>
+    </div>
+    <div class="upgrades" role="group" aria-label="Garden upgrades">
+      <button id="add" class="mint" aria-label="Call a wisp"><span aria-hidden="true">✧</span></button>
+      <button id="upgrade" class="amber" aria-label="Polish lanterns"><span aria-hidden="true">◈</span></button>
+      <button id="surge" class="lavender" aria-label="Kindle a beacon"><span aria-hidden="true">✴</span></button>
+    </div>
+    <p class="hint" id="message" role="status">Wisps crack boxes with each hit. Broken boxes open more space and release extra light.</p>
+  </section>
+</main>
+</body>
+</html>
+
+
