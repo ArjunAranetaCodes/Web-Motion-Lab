@@ -2,23 +2,25 @@
 
 AI-assisted experiments in 3D websites and web animation, including Three.js scenes, WebGL effects, scroll-driven camera moves, and interactive transitions.
 
+[Browse the live site](https://webmotionlab.dev/)
+
 ## Projects
 
-| Project | Entry point |
+| Project | Live demo |
 | --- | --- |
-| Draftroom | [Website prompt library](draftroom.html) |
-| Alpine Laptop Tour | [Demo](alpine-laptop-tour/index.html) |
-| Lantern Drift | [Browser game](lantern-drift/index.html) |
-| Kinetic Studio | [Template](templates/kinetic-studio/index.html) |
-| Second Floor | [Template](templates/second-floor/index.html) |
-| Tidelane Residences | [Demo](tidelane-residences/index.html) |
-| Courtyard House | [Demo](sites/courtyard-house/dist/index.html) |
-| Hinge Fold Study | [Demo](sites/hinge-fold-study/dist/index.html) |
-| Jacket Orbit | [Demo](sites/jacket-orbit/dist/index.html) |
-| Mouthworld | [Demo](sites/mouthworld/dist/index.html) |
-| Noctilux | [Demo](sites/noctilux/dist/index.html) |
-| Paper Houses | [Demo](sites/paper-houses/dist/index.html) |
-| Still Object | [Demo](still-object/dist/index.html) |
+| Draftroom | [Website prompt library](https://webmotionlab.dev/draftroom.html) |
+| Alpine Laptop Tour | [Demo](https://webmotionlab.dev/alpine-laptop-tour/index.html) |
+| Lantern Drift | [Browser game](https://webmotionlab.dev/lantern-drift/index.html) |
+| Kinetic Studio | [Template](https://webmotionlab.dev/templates/kinetic-studio/index.html) |
+| Second Floor | [Template](https://webmotionlab.dev/templates/second-floor/index.html) |
+| Tidelane Residences | [Demo](https://webmotionlab.dev/tidelane-residences/index.html) |
+| Courtyard House | [Demo](https://webmotionlab.dev/sites/courtyard-house/dist/index.html) |
+| Hinge Fold Study | [Demo](https://webmotionlab.dev/sites/hinge-fold-study/dist/index.html) |
+| Jacket Orbit | [Demo](https://webmotionlab.dev/sites/jacket-orbit/dist/index.html) |
+| Mouthworld | [Demo](https://webmotionlab.dev/sites/mouthworld/dist/index.html) |
+| Noctilux | [Demo](https://webmotionlab.dev/sites/noctilux/dist/index.html) |
+| Paper Houses | [Demo](https://webmotionlab.dev/sites/paper-houses/dist/index.html) |
+| Still Object | [Demo](https://webmotionlab.dev/still-object/dist/index.html) |
 
 Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to bundle the homepage and all standalone projects into `dist/`, then use `npm run preview` to preview it. Some projects load assets or libraries from external URLs.
 
@@ -26,52 +28,52 @@ Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to 
 
 ### Draftroom
 
-[![Draftroom desktop screenshot](screenshots/draftroom.jpg)](draftroom.html)
+[![Draftroom desktop screenshot](screenshots/draftroom.jpg)](https://webmotionlab.dev/draftroom.html)
 
 ### Alpine Laptop Tour
 
-[![Alpine Laptop Tour desktop screenshot](screenshots/alpine-laptop-tour.jpg)](alpine-laptop-tour/index.html)
+[![Alpine Laptop Tour desktop screenshot](screenshots/alpine-laptop-tour.jpg)](https://webmotionlab.dev/alpine-laptop-tour/index.html)
 
 ### Lantern Drift
 
-[![Lantern Drift desktop screenshot](screenshots/lantern-drift.jpg)](lantern-drift/index.html)
+[![Lantern Drift desktop screenshot](screenshots/lantern-drift.jpg)](https://webmotionlab.dev/lantern-drift/index.html)
 
 ### Kinetic Studio
 
-[![Kinetic Studio desktop screenshot](screenshots/kinetic-studio.jpg)](templates/kinetic-studio/index.html)
+[![Kinetic Studio desktop screenshot](screenshots/kinetic-studio.jpg)](https://webmotionlab.dev/templates/kinetic-studio/index.html)
 
 ### Second Floor
 
-[![Second Floor desktop screenshot](screenshots/second-floor.jpg)](templates/second-floor/index.html)
+[![Second Floor desktop screenshot](screenshots/second-floor.jpg)](https://webmotionlab.dev/templates/second-floor/index.html)
 
 ### Tidelane Residences
 
-[![Tidelane Residences desktop screenshot](screenshots/tidelane-residences.jpg)](tidelane-residences/index.html)
+[![Tidelane Residences desktop screenshot](screenshots/tidelane-residences.jpg)](https://webmotionlab.dev/tidelane-residences/index.html)
 
 ### Courtyard House
 
-[![Courtyard House desktop screenshot](screenshots/courtyard-house.jpg)](sites/courtyard-house/dist/index.html)
+[![Courtyard House desktop screenshot](screenshots/courtyard-house.jpg)](https://webmotionlab.dev/sites/courtyard-house/dist/index.html)
 
 ### Hinge Fold Study
 
-[![Hinge Fold Study desktop screenshot](screenshots/hinge-fold-study.jpg)](sites/hinge-fold-study/dist/index.html)
+[![Hinge Fold Study desktop screenshot](screenshots/hinge-fold-study.jpg)](https://webmotionlab.dev/sites/hinge-fold-study/dist/index.html)
 
 ### Jacket Orbit
 
-[![Jacket Orbit desktop screenshot](screenshots/jacket-orbit.jpg)](sites/jacket-orbit/dist/index.html)
+[![Jacket Orbit desktop screenshot](screenshots/jacket-orbit.jpg)](https://webmotionlab.dev/sites/jacket-orbit/dist/index.html)
 
 ### Mouthworld
 
-[![Mouthworld desktop screenshot](screenshots/mouthworld.jpg)](sites/mouthworld/dist/index.html)
+[![Mouthworld desktop screenshot](screenshots/mouthworld.jpg)](https://webmotionlab.dev/sites/mouthworld/dist/index.html)
 
 ### Noctilux
 
-[![Noctilux desktop screenshot](screenshots/noctilux.jpg)](sites/noctilux/dist/index.html)
+[![Noctilux desktop screenshot](screenshots/noctilux.jpg)](https://webmotionlab.dev/sites/noctilux/dist/index.html)
 
 ### Paper Houses
 
-[![Paper Houses desktop screenshot](screenshots/paper-houses.jpg)](sites/paper-houses/dist/index.html)
+[![Paper Houses desktop screenshot](screenshots/paper-houses.jpg)](https://webmotionlab.dev/sites/paper-houses/dist/index.html)
 
 ### Still Object
 
-[![Still Object desktop screenshot](screenshots/still-object.jpg)](still-object/dist/index.html)
+[![Still Object desktop screenshot](screenshots/still-object.jpg)](https://webmotionlab.dev/still-object/dist/index.html)
