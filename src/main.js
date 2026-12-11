@@ -1,4 +1,7 @@
+import { inject } from '@vercel/analytics';
 import './style.css';
+
+inject();
 
 const projects = [
   ['Noctilux', 'noctilux', 'sites/noctilux/dist/index.html', '3D & WebGL', 'A descent through a torchlit arcade and a violet portal.'],
