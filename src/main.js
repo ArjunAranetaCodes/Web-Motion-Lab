@@ -1,0 +1,66 @@
+import './style.css';
+
+const projects = [
+  ['Noctilux', 'noctilux', 'sites/noctilux/dist/index.html', '3D & WebGL', 'A descent through a torchlit arcade and a violet portal.'],
+  ['Second Floor', 'second-floor', 'templates/second-floor/index.html', 'Motion', 'A dance studio with scene wipes and a cursor ribbon.'],
+  ['Jacket Orbit', 'jacket-orbit', 'sites/jacket-orbit/dist/index.html', 'Motion', 'An interactive outerwear study with a scroll-led product reveal.'],
+  ['Tidelane Residences', 'tidelane-residences', 'tidelane-residences/index.html', 'Motion', 'A coastal architecture tour with scroll-driven camera moves.'],
+  ['Paper Houses', 'paper-houses', 'sites/paper-houses/dist/index.html', '3D & WebGL', 'Folded paper forms lead into a set of architectural scenes.'],
+  ['Kinetic Studio', 'kinetic-studio', 'templates/kinetic-studio/index.html', 'Motion', 'A studio homepage built around expressive typography and wave motion.'],
+  ['Courtyard House', 'courtyard-house', 'sites/courtyard-house/dist/index.html', '3D & WebGL', 'Explore an architectural plan and its spatial model.'],
+  ['Hinge Fold Study', 'hinge-fold-study', 'sites/hinge-fold-study/dist/index.html', '3D & WebGL', 'Four textured planes become a study in folding and light.'],
+  ['Alpine Laptop Tour', 'alpine-laptop-tour', 'alpine-laptop-tour/index.html', 'Motion', 'A laptop reveal introduces a field guide to the Dolomites.'],
+  ['Still Object', 'still-object', 'still-object/dist/index.html', '3D & WebGL', 'An interactive study of a dinner plate, its form and material.'],
+  ['Mouthworld', 'mouthworld', 'sites/mouthworld/dist/index.html', 'Play', 'A character-driven experiment in playful web interaction.'],
+  ['Lantern Drift', 'lantern-drift', 'lantern-drift/index.html', 'Play', 'A browser game set on a grid of shifting light.'],
+  ['Draftroom', 'draftroom', 'draftroom.html', 'Prompts', 'Browse website concepts and tailor prompts for your AI builder.'],
+];
+
+const categories = ['All projects', '3D & WebGL', 'Motion', 'Play', 'Prompts'];
+const grid = document.querySelector('#projects');
+const filters = document.querySelector('.filters');
+const search = document.querySelector('#search');
+const count = document.querySelector('#count');
+const empty = document.querySelector('#empty');
+let activeCategory = categories[0];
+
+function render() {
+  const query = search.value.trim().toLowerCase();
+  const visible = projects.filter(([title, , , category, description]) =>
+    (activeCategory === categories[0] || category === activeCategory) &&
+    [title, category, description].join(' ').toLowerCase().includes(query),
+  );
+
+  grid.innerHTML = visible.map(([title, slug, entry, category, description]) => `
+    <article class="project">
+      <a href="./${entry}" aria-label="Open ${title}">
+        <div class="project-image"><img src="./screenshots/${slug}.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+        <div class="project-copy">
+          <span class="category">${category}</span>
+          <h3>${title}</h3>
+          <p>${description}</p>
+        </div>
+      </a>
+    </article>
+  `).join('');
+  count.textContent = `${visible.length} ${visible.length === 1 ? 'project' : 'projects'}`;
+  empty.hidden = visible.length > 0;
+}
+
+for (const category of categories) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = category;
+  button.setAttribute('aria-pressed', String(category === activeCategory));
+  button.addEventListener('click', () => {
+    activeCategory = category;
+    for (const filter of filters.children) {
+      filter.setAttribute('aria-pressed', String(filter === button));
+    }
+    render();
+  });
+  filters.append(button);
+}
+
+search.addEventListener('input', render);
+render();

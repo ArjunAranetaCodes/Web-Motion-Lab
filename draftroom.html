@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Browse and customize original website design prompts.">
+<title>Draftroom — Website prompt library</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="brand" href="#">▦ Draftroom</a><div class="header-actions"><a href="templates/second-floor/index.html">Dance template</a><a href="templates/kinetic-studio/index.html">Motion template</a><button id="saved" aria-pressed="false">Saved <span id="count">0</span></button></div></div></header>
+<main class="wrap">
+<section class="hero">
+<div><p class="eyebrow">WEBSITE PROMPT LIBRARY</p><h1>Start with<br>a good draft.</h1><p>Explore original website concepts, tailor the brief, and copy a prompt into your preferred builder.</p><a class="primary" href="#library">Explore the library</a></div>
+<div class="hero-preview" aria-hidden="true"><span>FIELD NOTES / 01</span><strong>Make room<br>for ideas.</strong><div class="shape"></div></div>
+</section>
+<section id="library">
+<div class="library-heading"><h2>Browse concepts</h2><input id="search" type="search" placeholder="Search concepts" aria-label="Search concepts"></div>
+<div id="filters" aria-label="Filter by category"></div>
+<p id="results" role="status"></p>
+<div id="grid"></div>
+</section>
+</main>
+<footer class="wrap">Draftroom</footer>
+<dialog id="detail" aria-labelledby="title">
+<div class="dialog-head"><div><p class="eyebrow" id="category"></p><h2 id="title"></h2></div><form method="dialog"><button aria-label="Close preview">Close</button></form></div>
+<div id="preview"></div>
+<label for="prompt">Customize the prompt</label>
+<textarea id="prompt" rows="6"></textarea>
+<div class="actions"><button id="copy" class="primary">Copy prompt</button><button id="reset">Reset prompt</button><span id="status" role="status"></span></div>
+</dialog>
+</body>
+</html>

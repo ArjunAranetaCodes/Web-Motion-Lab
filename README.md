@@ -6,7 +6,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Entry point |
 | --- | --- |
-| Draftroom | [Website prompt library](index.html) |
+| Draftroom | [Website prompt library](draftroom.html) |
 | Alpine Laptop Tour | [Demo](alpine-laptop-tour/index.html) |
 | Lantern Drift | [Browser game](lantern-drift/index.html) |
 | Kinetic Studio | [Template](templates/kinetic-studio/index.html) |
@@ -20,13 +20,13 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 | Paper Houses | [Demo](sites/paper-houses/dist/index.html) |
 | Still Object | [Demo](still-object/dist/index.html) |
 
-Serve the repository from its root with a static HTTP server, then open a project entry point in your browser. For example, with Python installed, run `python -m http.server 8000` and open `http://localhost:8000`. Some projects load assets or libraries from external URLs.
+Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to bundle the homepage and all standalone projects into `dist/`, then use `npm run preview` to preview it. Some projects load assets or libraries from external URLs.
 
 ## Screenshots
 
 ### Draftroom
 
-[![Draftroom desktop screenshot](screenshots/draftroom.jpg)](index.html)
+[![Draftroom desktop screenshot](screenshots/draftroom.jpg)](draftroom.html)
 
 ### Alpine Laptop Tour
 

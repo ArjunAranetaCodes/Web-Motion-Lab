@@ -6,7 +6,7 @@ Second Floor is a standalone contemporary dance studio template. Its six scenes 
 
 1. Copy the entire [Second Floor folder](./) into your project. Keep the HTML, CSS, JavaScript, and JPEGs together.
 2. Open [index.html](./index.html) in a modern browser. The template uses plain HTML, CSS, and JavaScript and requires no build or dependencies.
-3. For a standalone copy, update the footer’s Draftroom link, which points to `../../index.html`. To integrate it with Draftroom as it is here, use the **Dance template** link in the [Draftroom homepage](../../index.html).
+3. For a standalone copy, update the footer’s Draftroom link, which points to `../../draftroom.html`. To integrate it with Draftroom as it is here, use the **Dance template** link in the [Draftroom homepage](../../draftroom.html).
 
 ## Rebuild or adapt the effects
 

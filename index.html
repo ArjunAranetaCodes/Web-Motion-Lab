@@ -1,36 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Browse and customize original website design prompts.">
-<title>Draftroom — Website prompt library</title>
-<link rel="stylesheet" href="styles.css">
-<script defer src="app.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore AI-assisted Three.js, WebGL, and web animation projects.">
+  <meta name="theme-color" content="#f4f3eb">
+  <title>Web Motion Lab · Interactive design library</title>
+  <script type="module" src="/src/main.js"></script>
 </head>
 <body>
-<header class="top"><div class="wrap bar"><a class="brand" href="#">▦ Draftroom</a><div class="header-actions"><a href="templates/second-floor/index.html">Dance template</a><a href="templates/kinetic-studio/index.html">Motion template</a><button id="saved" aria-pressed="false">Saved <span id="count">0</span></button></div></div></header>
-<main class="wrap">
-<section class="hero">
-<div><p class="eyebrow">WEBSITE PROMPT LIBRARY</p><h1>Start with<br>a good draft.</h1><p>Explore original website concepts, tailor the brief, and copy a prompt into your preferred builder.</p><a class="primary" href="#library">Explore the library</a></div>
-<div class="hero-preview" aria-hidden="true"><span>FIELD NOTES / 01</span><strong>Make room<br>for ideas.</strong><div class="shape"></div></div>
-</section>
-<section id="library">
-<div class="library-heading"><h2>Browse concepts</h2><input id="search" type="search" placeholder="Search concepts" aria-label="Search concepts"></div>
-<div id="filters" aria-label="Filter by category"></div>
-<p id="results" role="status"></p>
-<div id="grid"></div>
-</section>
-</main>
-<footer class="wrap">Draftroom</footer>
-<dialog id="detail" aria-labelledby="title">
-<div class="dialog-head"><div><p class="eyebrow" id="category"></p><h2 id="title"></h2></div><form method="dialog"><button aria-label="Close preview">Close</button></form></div>
-<div id="preview"></div>
-<label for="prompt">Customize the prompt</label>
-<textarea id="prompt" rows="6"></textarea>
-<div class="actions"><button id="copy" class="primary">Copy prompt</button><button id="reset">Reset prompt</button><span id="status" role="status"></span></div>
-</dialog>
+  <a class="skip-link" href="#library">Skip to the library</a>
+  <header class="site-header shell">
+    <a class="brand" href="./" aria-label="Web Motion Lab home"><span class="mark" aria-hidden="true">✳</span> Web Motion Lab</a>
+    <nav aria-label="Main"><a href="#library">Library</a><a href="./draftroom.html">Prompts</a></nav>
+    <a class="repo-link" href="https://github.com/ArjunAranetaCodes/Web-Motion-Lab">GitHub</a>
+  </header>
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Websites<br>that <em>move.</em></h1>
+        <p>A collection of AI-assisted 3D websites, scroll experiences, and motion studies. Open a demo or dig into the code.</p>
+        <a class="primary" href="#library">Explore the library</a>
+      </div>
+      <a class="feature" href="./sites/noctilux/dist/index.html" aria-label="Open the Noctilux demo">
+        <img src="./screenshots/noctilux.jpg" alt="A violet portal glowing at the end of Noctilux’s stone arcade" width="1440" height="900" fetchpriority="high">
+        <div class="feature-caption"><span>Featured project</span><strong>Noctilux</strong><span class="feature-type">WebGL</span></div>
+      </a>
+    </section>
+    <section class="library shell" id="library" aria-labelledby="library-title">
+      <div class="section-head">
+        <h2 id="library-title">The library</h2>
+        <label class="search"><span class="sr-only">Search projects</span><input type="search" id="search" placeholder="Search projects"></label>
+      </div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Project category"></div>
+        <p id="count" role="status"></p>
+      </div>
+      <div id="projects" class="projects"></div>
+      <p id="empty" class="empty" hidden>No matching projects. Try another search or category.</p>
+    </section>
+  </main>
+  <footer class="site-footer shell"><a class="brand" href="./"><span class="mark" aria-hidden="true">✳</span> Web Motion Lab</a><a href="https://github.com/ArjunAranetaCodes/Web-Motion-Lab">Browse the source on GitHub</a></footer>
 </body>
 </html>
-
-
