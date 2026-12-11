@@ -19,6 +19,7 @@ const projects = [
   ['Draftroom', 'draftroom', 'draftroom.html', 'Prompts', 'Browse website concepts and tailor prompts for your AI builder.'],
 ];
 
+const sourceRepository = 'https://github.com/ArjunAranetaCodes/Web-Motion-Lab';
 const categories = ['All projects', '3D & WebGL', 'Motion', 'Play', 'Prompts'];
 const grid = document.querySelector('#projects');
 const filters = document.querySelector('.filters');
@@ -34,18 +35,29 @@ function render() {
     [title, category, description].join(' ').toLowerCase().includes(query),
   );
 
-  grid.innerHTML = visible.map(([title, slug, entry, category, description]) => `
-    <article class="project">
-      <a href="./${entry}" aria-label="Open ${title}">
-        <div class="project-image"><img src="./screenshots/${slug}.jpg" alt="" width="1440" height="900" loading="lazy"></div>
-        <div class="project-copy">
-          <span class="category">${category}</span>
-          <h3>${title}</h3>
-          <p>${description}</p>
+  grid.innerHTML = visible.map(([title, slug, entry, category, description]) => {
+    const sourceFolder = entry.replace(/(?:\/dist)?\/index\.html$/, '');
+    const source = entry === 'draftroom.html'
+      ? sourceRepository
+      : `${sourceRepository}/tree/main/${sourceFolder}`;
+
+    return `
+      <article class="project">
+        <a href="./${entry}" aria-label="Open ${title}">
+          <div class="project-image"><img src="./screenshots/${slug}.jpg" alt="" width="1440" height="900" loading="lazy"></div>
+          <div class="project-copy">
+            <span class="category">${category}</span>
+            <h3>${title}</h3>
+            <p>${description}</p>
+          </div>
+        </a>
+        <div class="project-actions">
+          <a class="project-demo" href="./${entry}" aria-label="Open ${title} demo">Demo</a>
+          <a href="${source}" target="_blank" rel="noopener" aria-label="Open ${title} source on GitHub in a new tab">Source</a>
         </div>
-      </a>
-    </article>
-  `).join('');
+      </article>
+    `;
+  }).join('');
   count.textContent = `${visible.length} ${visible.length === 1 ? 'project' : 'projects'}`;
   empty.hidden = visible.length > 0;
 }
