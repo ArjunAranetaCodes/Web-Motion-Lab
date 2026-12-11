@@ -21,7 +21,7 @@ const projects = [
 ];
 
 const sourceRepository = 'https://github.com/ArjunAranetaCodes/Web-Motion-Lab';
-const categories = ['All projects', '3D & WebGL', 'Motion', 'Play', 'Prompts'];
+const categories = ['All projects', '3D & WebGL', 'Motion', 'Play'];
 const grid = document.querySelector('#projects');
 const filters = document.querySelector('.filters');
 const search = document.querySelector('#search');
