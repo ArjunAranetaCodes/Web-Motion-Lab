@@ -9,6 +9,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 | Project | Preview | Live demo |
 | --- | --- | --- |
 | Veyra | <a href="https://webmotionlab.dev/sites/veyra/dist/index.html"><img src="screenshots/veyra.jpg" alt="Veyra preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/veyra/dist/index.html) |
+| Ferrule | <a href="https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html"><img src="screenshots/ferrule-fountain-pen.jpg" alt="Ferrule preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html) |
 | Draftroom | <a href="https://webmotionlab.dev/draftroom.html"><img src="screenshots/draftroom.jpg" alt="Draftroom preview" width="144"></a> | [Website prompt library](https://webmotionlab.dev/draftroom.html) |
 | Alpine Laptop Tour | <a href="https://webmotionlab.dev/alpine-laptop-tour/index.html"><img src="screenshots/alpine-laptop-tour.jpg" alt="Alpine Laptop Tour preview" width="144"></a> | [Demo](https://webmotionlab.dev/alpine-laptop-tour/index.html) |
 | Lantern Drift | <a href="https://webmotionlab.dev/lantern-drift/index.html"><img src="screenshots/lantern-drift.jpg" alt="Lantern Drift preview" width="144"></a> | [Browser game](https://webmotionlab.dev/lantern-drift/index.html) |

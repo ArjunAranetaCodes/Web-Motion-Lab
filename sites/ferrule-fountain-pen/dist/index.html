@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An interactive cutaway of a fountain pen, from cap and nib to ink converter.">
+<title>Ferrule · Anatomy of a fountain pen</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="pen-3d.js"></script>
+<script defer src="pen.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><a class="wordmark" href="#reveal">FERRULE</a>
+<details class="chapter-menu">
+<summary>Chapters <span aria-hidden="true"></span></summary>
+<nav aria-label="Pen parts">
+<a href="#cap">Cap</a><a href="#nib">Nib &amp; feed</a><a href="#ink">Ink system</a><a href="#paper">On paper</a>
+</nav>
+</details>
+</header>
+<main id="main">
+<div class="exhibit">
+<figure class="stage">
+<canvas width="960" height="590" role="img" aria-label="Illustration of a fountain pen with a lacquered ink-blue body, gold nib and removable ink converter"></canvas>
+<canvas class="pen-3d" width="960" height="590" aria-hidden="true" hidden></canvas>
+<figcaption><span id="view">Assembled</span><span id="progress" aria-hidden="true"></span></figcaption>
+</figure>
+<div class="chapters">
+<section id="reveal" data-stage="0" class="intro">
+<p class="kicker">FOUNTAIN PEN</p>
+<h1>Before<br>the <em>first line.</em></h1>
+<p>Follow the ink from reservoir to paper, one part at a time.</p>
+<a class="button" href="#cap">Explore the parts</a>
+</section>
+<section id="cap" data-stage="1">
+<p class="kicker">CAP &amp; CLIP</p>
+<h2>Lift the cap.</h2>
+<p>An inner seal slows evaporation around the nib. The spring clip holds the capped pen in a pocket or notebook cover.</p>
+</section>
+<section id="nib" data-stage="2">
+<p class="kicker">NIB &amp; FEED</p>
+<h2>A narrow<br>path for ink.</h2>
+<p>The nib’s slit carries ink to the tip. Beneath it, the finned feed regulates the flow and lets air return to the reservoir.</p>
+</section>
+<section id="ink" data-stage="3">
+<p class="kicker">BARREL &amp; CONVERTER</p>
+<h2>Refill from<br>the bottle.</h2>
+<p>The barrel unscrews to expose the converter. Turn its knob to raise the piston and draw bottled ink into the clear chamber.</p>
+</section>
+<section id="paper" data-stage="4">
+<p class="kicker">ON PAPER</p>
+<h2>Make a mark.</h2>
+<p>As the pen comes back together, follow the nib across the page and watch the wet line settle into the paper.</p>
+<button type="button" hidden id="replay">Replay the stroke</button>
+</section>
+</div></div>
+</main>
+<footer><a class="wordmark" href="#reveal">FERRULE</a><span>An interactive fountain pen study</span><a href="#reveal">Back to top</a></footer>
+</body></html>
