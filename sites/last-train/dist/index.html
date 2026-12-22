@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#121313">
+<meta name="description" content="An after-dark nature photography portfolio seen through the windows of a night train.">
+<title>The Last Train</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body id="aboard">
+<main>
+<section class="journey" aria-label="The Last Train journey">
+  <div class="screen">
+    <div id="view" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="top"><span class="mark" aria-hidden="true">◒</span><span>The Last Train</span><a class="route" href="#gallery">Photo gallery</a></header>
+    <div class="title" id="intro">
+      <p class="edition">NATURE PHOTOGRAPHY</p>
+      <h1>The Last<br><em>Train.</em></h1>
+      <p class="prompt">Five landscapes after dark. Scroll to look through the windows.</p>
+    </div>
+    <div class="destination" id="destination" aria-hidden="true">
+      <span id="dest-number"></span><strong id="dest-title"></strong><p id="dest-caption"></p>
+    </div>
+    <footer class="controls">
+      <div class="track" aria-hidden="true"><div id="progress"></div></div>
+      <nav aria-label="Destinations">
+        <button type="button" data-stop="0" aria-current="step"><span>01</span> Rain City</button>
+        <button type="button" data-stop="1"><span>02</span> Snowline</button>
+        <button type="button" data-stop="2"><span>03</span> Moon Coast</button>
+        <button type="button" data-stop="3"><span>04</span> Ember Canyon</button>
+        <button type="button" data-stop="4"><span>05</span> Aurora Lake</button>
+      </nav>
+      <button class="advance" id="advance" type="button"><span class="wheel" aria-hidden="true"></span><span id="advance-label">Look inside</span></button>
+    </footer>
+    <p id="status" role="status" class="sr-only"></p>
+  </div>
+</section>
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+  <header class="gallery-header">
+    <div><p class="edition">THE LAST TRAIN</p><h2 id="gallery-title">After dark</h2></div>
+    <a href="#aboard">Back aboard</a>
+  </header>
+  <div class="photo-grid">
+    <figure>
+      <a class="photo-link" href="./photos/rain-city.jpg" aria-label="View Rain City at full size"><img src="./photos/rain-city.jpg" alt="A heron in a rain-dark estuary with distant city lights." loading="lazy" decoding="async" width="1672" height="941"></a>
+      <figcaption><h3>Rain City</h3><p>A heron at the water’s edge, where the city lights meet the reeds.</p></figcaption>
+    </figure>
+    <figure>
+      <a class="photo-link" href="./photos/snowline.jpg" aria-label="View Snowline at full size"><img src="./photos/snowline.jpg" alt="Snow-covered spruce framing a valley beneath an overcast sky." loading="lazy" decoding="async" width="1672" height="941"></a>
+      <figcaption><h3>Snowline</h3><p>A narrow valley framed by snow-laden spruce.</p></figcaption>
+    </figure>
+    <figure>
+      <a class="photo-link" href="./photos/moon-coast.jpg" aria-label="View Moon Coast at full size"><img src="./photos/moon-coast.jpg" alt="Moonlit sea stacks and pale surf on a rocky coast." loading="lazy" decoding="async" width="1536" height="1024"></a>
+      <figcaption><h3>Moon Coast</h3><p>Moonlight on the water beyond a black-rock shore.</p></figcaption>
+    </figure>
+    <figure>
+      <a class="photo-link" href="./photos/ember-canyon.jpg" aria-label="View Ember Canyon at full size"><img src="./photos/ember-canyon.jpg" alt="Layered sandstone cliffs above a winding river at dusk." loading="lazy" decoding="async" width="1536" height="1024"></a>
+      <figcaption><h3>Ember Canyon</h3><p>The last warm light catches the rim of a sandstone canyon.</p></figcaption>
+    </figure>
+    <figure>
+      <a class="photo-link" href="./photos/aurora-lake.jpg" aria-label="View Aurora Lake at full size"><img src="./photos/aurora-lake.jpg" alt="Green northern lights above dark mountains and their reflections." loading="lazy" decoding="async" width="1672" height="941"></a>
+      <figcaption><h3>Aurora Lake</h3><p>Northern lights reflected in a still mountain lake.</p></figcaption>
+    </figure>
+  </div>
+  <p class="image-credit">AI-generated imagery in the style of nature photography.</p>
+</section>
+</main>
+<dialog class="photo-viewer" aria-label="Full-size photograph">
+  <button type="button" aria-label="Close photograph">Close <span aria-hidden="true">×</span></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</dialog>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -8,6 +8,8 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Preview | Live demo |
 | --- | --- | --- |
+| Veyra | <a href="https://webmotionlab.dev/sites/veyra/dist/index.html"><img src="screenshots/veyra.jpg" alt="Veyra preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/veyra/dist/index.html) |
+| Ferrule | <a href="https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html"><img src="screenshots/ferrule-fountain-pen.jpg" alt="Ferrule preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html) |
 | Draftroom | <a href="https://webmotionlab.dev/draftroom.html"><img src="screenshots/draftroom.jpg" alt="Draftroom preview" width="144"></a> | [Website prompt library](https://webmotionlab.dev/draftroom.html) |
 | Alpine Laptop Tour | <a href="https://webmotionlab.dev/alpine-laptop-tour/index.html"><img src="screenshots/alpine-laptop-tour.jpg" alt="Alpine Laptop Tour preview" width="144"></a> | [Demo](https://webmotionlab.dev/alpine-laptop-tour/index.html) |
 | Lantern Drift | <a href="https://webmotionlab.dev/lantern-drift/index.html"><img src="screenshots/lantern-drift.jpg" alt="Lantern Drift preview" width="144"></a> | [Browser game](https://webmotionlab.dev/lantern-drift/index.html) |
@@ -17,6 +19,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 | Courtyard House | <a href="https://webmotionlab.dev/sites/courtyard-house/dist/index.html"><img src="screenshots/courtyard-house.jpg" alt="Courtyard House preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/courtyard-house/dist/index.html) |
 | Hinge Fold Study | <a href="https://webmotionlab.dev/sites/hinge-fold-study/dist/index.html"><img src="screenshots/hinge-fold-study.jpg" alt="Hinge Fold Study preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/hinge-fold-study/dist/index.html) |
 | Jacket Orbit | <a href="https://webmotionlab.dev/sites/jacket-orbit/dist/index.html"><img src="screenshots/jacket-orbit.jpg" alt="Jacket Orbit preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/jacket-orbit/dist/index.html) |
+| The Last Train | <a href="https://webmotionlab.dev/sites/last-train/dist/index.html"><img src="sites/last-train/dist/photos/aurora-lake.jpg" alt="Aurora Lake from The Last Train" width="144"></a> | [Demo](https://webmotionlab.dev/sites/last-train/dist/index.html) |
 | Mouthworld | <a href="https://webmotionlab.dev/sites/mouthworld/dist/index.html"><img src="screenshots/mouthworld.jpg" alt="Mouthworld preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/mouthworld/dist/index.html) |
 | Noctilux | <a href="https://webmotionlab.dev/sites/noctilux/dist/index.html"><img src="screenshots/noctilux.jpg" alt="Noctilux preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/noctilux/dist/index.html) |
 | Paper Houses | <a href="https://webmotionlab.dev/sites/paper-houses/dist/index.html"><img src="screenshots/paper-houses.jpg" alt="Paper Houses preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/paper-houses/dist/index.html) |
@@ -25,6 +28,10 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to bundle the homepage and all standalone projects into `dist/`, then use `npm run preview` to preview it. Some projects load assets or libraries from external URLs.
 
 ## Screenshots
+
+### Veyra
+
+[![Veyra desktop screenshot](screenshots/veyra.jpg)](https://webmotionlab.dev/sites/veyra/dist/index.html)
 
 ### Draftroom
 
