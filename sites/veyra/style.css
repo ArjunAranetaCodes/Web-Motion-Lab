@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{background:#07070a;color:#f7f7fa;font:14px Manrope Variable,Arial,sans-serif;margin:0;overflow:hidden}
+canvas{position:absolute;inset:0;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+header,footer,strong,button,nav,small{display:flex;align-items:center}
+header,footer{position:absolute;left:4%;right:4%;gap:32px}
+header{top:5%}footer{bottom:5%;justify-content:space-between}
+strong{margin-right:auto;font-size:26px;letter-spacing:-1.5px;gap:9px}
+button{font:inherit;font-weight:550;border:none;color:inherit;background:none;cursor:pointer;gap:10px;padding:0;justify-content:center}
+#about,nav button,#reset{border:1px solid #ffffff50;border-radius:50px;padding:0 21px;height:44px}
+#about span{font:20px Arial}
+button:hover{color:#a7ccff}
+nav button:hover,#about:hover,#reset:hover{background:white;color:black}
+i,i:after,i:before{height:16px;width:2px;background:currentColor;display:block}
+i{position:relative;margin-right:6px}
+i:before,i:after{content:'';position:absolute;left:-5px;top:4px;height:8px}
+i:after{left:5px;height:12px;top:2px}
+.on i{animation:pulse .6s infinite alternate}
+@keyframes pulse{to{transform:scaleY(.45)}}
+main{position:absolute;left:7%;top:50%;transform:translateY(-50%);pointer-events:none}
+small{font:12px Consolas,monospace;text-transform:uppercase;letter-spacing:1.4px;color:#aaaab3;gap:12px}
+main small{font-size:14px;margin-left:6px}b{color:white;font-weight:400}
+em{width:62px;height:1px;background:#696970}
+h1{font-size:clamp(70px,10vw,175px);font-weight:500;letter-spacing:-.085em;line-height:1;margin:20px 0 40px -.055em}
+nav{gap:12px;pointer-events:auto;width:fit-content}
+nav button{width:54px;height:54px;font:26px Arial;padding:0}
+u{background:#8fffd0;border-radius:50%;width:7px;height:7px;box-shadow:0 0 10px #8fffd077}
+.hint{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+dialog{background:#16161cec;color:white;border:1px solid #ffffff30;border-radius:20px;width:min(360px,90vw);padding:28px;backdrop-filter:blur(20px)}
+dialog::backdrop{background:#0006}
+#settings{margin:auto 4% 10vh auto}
+#settings::backdrop{background:transparent}
+.close{float:right;font-size:24px}h2{margin:0 0 24px}p{line-height:1.7;color:#ccc}
+label{display:flex;justify-content:space-between;margin-bottom:24px}input{accent-color:#abbaff}
+@media(max-width:700px){header,footer{left:6%;right:6%;gap:18px}header{top:3%}strong{font-size:21px;gap:5px}strong svg{width:30px}button{font-size:12px}#about{padding:0 11px;height:36px}main{top:auto;bottom:13%;transform:none;right:7%}h1{margin:10px 0 0}nav{position:absolute;bottom:5px;right:0;gap:8px}nav button{width:43px;height:43px}small{font-size:10px}.hint{display:none}footer{bottom:4%}}
+html{scrollbar-width:none;overscroll-behavior-y:none}
+body{overflow:visible;height:var(--gallery-height,600dvh)}
+.stage{position:fixed;inset:0;overflow:hidden}
+canvas{touch-action:pan-y pinch-zoom}
+em{background:linear-gradient(to right,#fff var(--progress,0%),#696970 0)}
+html:has(dialog[open]){overflow:hidden}
+@media(max-width:700px){.hint{display:block;font-size:0}.hint:after{content:"↕ Swipe";font-size:10px}}
