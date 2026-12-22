@@ -5,6 +5,7 @@ import './hero-warp.js';
 inject();
 
 const projects = [
+  ['Flux — Curl Noise', 'curl-noise', 'sites/curl-noise/dist/index.html', '3D & WebGL', 'Bend luminous strands with your cursor and tune the speed and turbulence of three flow fields.'],
   ['Ferrule', 'ferrule-fountain-pen', 'sites/ferrule-fountain-pen/dist/index.html', '3D & WebGL', 'A rotating fountain pen that comes apart as you scroll.'],
   ['Veyra', 'veyra', 'sites/veyra/dist/index.html', '3D & WebGL', 'Scroll to morph six holographic sculptures and drag to rotate them.'],
   ['The Last Train', 'last-train', 'sites/last-train/dist/index.html', '3D & WebGL', 'A scroll-driven night train through five nature photographs.', 'sites/last-train/dist/photos/aurora-lake.jpg'],

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flux — Curl Noise</title></head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<header><strong><svg width="42" height="36" viewBox="0 0 42 36" fill="none" stroke="currentColor" stroke-width="3"><path d="M1 19Q12 19 17 10T37 2M2 26Q15 26 21 16T40 9M5 33Q19 33 25 23T41 16"/></svg>Flux</strong><button id="about">About <span>↗</span></button></header>
+<main><small><i></i> Interactive field &nbsp; / &nbsp; 01</small><h1>Curl Noise</h1>
+<button id="tune"><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.4"><path d="M2 6H5M9 6H18M2 14H11M15 14H18"/><circle cx="7" cy="6" r="2"/><circle cx="13" cy="14" r="2"/></svg>Adjust field</button>
+<section hidden><label>Speed<input type="range" min="0.1" max="3" step=".1" value="1"></label><label>Turbulence<input type="range" min="0" max="2" step=".05" value="1"></label><button id="reset">Reset</button><button id="done">Done</button></section></main>
+<footer><div><button id="prev" aria-label="Previous field">←</button><button id="next" aria-label="Next field">→</button><output>01</output><b></b>03</div>
+<small class="hint">Move cursor to interact</small><div><button id="pause" aria-label="Pause">Ⅱ</button><button id="full" aria-label="Toggle fullscreen"><svg width="18" height="18" viewBox="0 0 18 18" stroke="currentColor" fill="none" stroke-width="1.5"><path d="M2 7V2H7M11 2H16V7M16 11V16H11M7 16H2V11"/></svg></button></div></footer>
+<dialog><form method="dialog"><button aria-label="Close">×</button></form><h2>About Flux</h2><p>Flux is a collection of three moving fields drawn in real time with Three.js and WebGL. Each filament follows a swirling flow shaped by the curl of a noise field.</p><p>Move or drag across the strands to bend them. Use the arrows to explore each field, or adjust the speed and turbulence.</p></dialog>
+<script type="module" src="/main.js"></script></body></html>

@@ -8,6 +8,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Preview | Live demo |
 | --- | --- | --- |
+| Flux — Curl Noise | <a href="https://webmotionlab.dev/sites/curl-noise/dist/index.html"><img src="screenshots/curl-noise.jpg" alt="Flux preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/curl-noise/dist/index.html) |
 | Veyra | <a href="https://webmotionlab.dev/sites/veyra/dist/index.html"><img src="screenshots/veyra.jpg" alt="Veyra preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/veyra/dist/index.html) |
 | Ferrule | <a href="https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html"><img src="screenshots/ferrule-fountain-pen.jpg" alt="Ferrule preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html) |
 | Draftroom | <a href="https://webmotionlab.dev/draftroom.html"><img src="screenshots/draftroom.jpg" alt="Draftroom preview" width="144"></a> | [Website prompt library](https://webmotionlab.dev/draftroom.html) |
@@ -28,6 +29,10 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to bundle the homepage and all standalone projects into `dist/`, then use `npm run preview` to preview it. Some projects load assets or libraries from external URLs.
 
 ## Screenshots
+
+### Flux — Curl Noise
+
+[![Flux desktop screenshot](screenshots/curl-noise.jpg)](https://webmotionlab.dev/sites/curl-noise/dist/index.html)
 
 ### Veyra
 

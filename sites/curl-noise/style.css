@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 75% 46%,#072127,#03080c 66%);color:#f4faf9;font:500 15px 'Manrope Variable',sans-serif;height:100dvh;overflow:hidden;--accent:#91ffe1;--pad:5vw}
+canvas{position:fixed;inset:0;touch-action:none}
+header,footer,div,strong,button,small,label{display:flex;align-items:center}
+header,footer{position:absolute;left:var(--pad);right:var(--pad);justify-content:space-between}
+header{top:5vh}strong{font-size:28px;letter-spacing:-1.6px;gap:10px}strong svg,i{color:var(--accent)}
+button{cursor:pointer;border:1px solid #ffffff4a;border-radius:40px;background:#08131750;color:inherit;justify-content:center;font:inherit;width:48px;height:48px;transition:.25s}
+button:hover{background:#ffffff24;border-color:white}
+#about,#reset{border:none;width:auto;gap:10px;background:none}#about:hover,#reset:hover{color:var(--accent)}span{font-size:21px}
+main{position:absolute;left:var(--pad);top:49%;transform:translateY(-50%);pointer-events:none}
+main button,section{pointer-events:auto}
+small,footer{font:11px monospace;text-transform:uppercase;letter-spacing:1.8px}
+i{background:currentColor;width:7px;height:7px;border-radius:100%;margin-right:14px;box-shadow:0 0 14px}
+h1{font-size:clamp(62px,9vw,185px);font-weight:400;letter-spacing:-.082em;margin:.18em 0 .36em -.055em;line-height:1.08}
+#tune{width:auto;padding:0 23px;gap:12px;font-size:14px;backdrop-filter:blur(14px)}
+footer{bottom:5vh;color:#95a5ac}div{gap:10px}footer button,output{color:white}footer button{font:22px Arial}#pause{font:bold 16px Arial}
+output{margin-left:16px}b{width:52px;height:1px;background:#ffffff5c}
+.hint{position:absolute;left:50%;transform:translateX(-50%);font-size:10px;color:#bfd2d4}
+dialog,section{background:#091418ef;color:white;border:1px solid #ffffff35;border-radius:22px;padding:25px;backdrop-filter:blur(20px)}
+section{position:absolute;bottom:0;left:0;width:285px}label{justify-content:space-between;margin-bottom:20px;font-size:14px}input{accent-color:var(--accent)}#reset{height:23px;padding:0}
+dialog{max-width:min(420px,90vw);line-height:1.7}dialog::backdrop{background:#0008}form, #reset{float:right}h2{margin:0}
+@media(max-width:760px){.hint{display:none}body{--pad:6vw}main{top:32%}h1{font-size:16vw}button{width:42px;height:42px}b{width:26px}output{margin-left:3px}small{font-size:10px}strong{font-size:24px}}
+@media(max-height:500px){main{top:48%}h1{font-size:11vh}section{bottom:-35px}button{height:36px;width:36px}}
+h1{letter-spacing:-.065em;word-spacing:.09em}#done{width:auto;height:30px;padding:0 14px}main small{white-space:pre}
