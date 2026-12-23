@@ -11,6 +11,7 @@ const projects = [
   ['The Last Train', 'last-train', 'sites/last-train/dist/index.html', '3D & WebGL', 'A scroll-driven night train through five nature photographs.', 'sites/last-train/dist/photos/aurora-lake.jpg'],
   ['Noctilux', 'noctilux', 'sites/noctilux/dist/index.html', '3D & WebGL', 'A descent through a torchlit arcade and a violet portal.'],
   ['Second Floor', 'second-floor', 'templates/second-floor/index.html', 'Motion', 'A dance studio with scene wipes and a cursor ribbon.'],
+  ['Still Air', 'still-air', 'templates/still-air/index.html', '3D & WebGL', 'A scroll-driven fragrance study with a glass bottle and layered botanical cutouts.', 'templates/still-air/bottle.jpg'],
   ['Jacket Orbit', 'jacket-orbit', 'sites/jacket-orbit/dist/index.html', 'Motion', 'An interactive outerwear study with a scroll-led product reveal.'],
   ['Tidelane Residences', 'tidelane-residences', 'tidelane-residences/index.html', 'Motion', 'A coastal architecture tour with scroll-driven camera moves.'],
   ['Paper Houses', 'paper-houses', 'sites/paper-houses/dist/index.html', '3D & WebGL', 'Folded paper forms lead into a set of architectural scenes.'],

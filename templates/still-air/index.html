@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Still Air, an independent fragrance studio concept.">
+<title>Still Air — Fragrance Studio</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="vendor/three.min.js"></script>
+<script defer src="bottle.js"></script>
+<script defer src="motion.js"></script>
+</head>
+<body id="top">
+<header class="mast"><a class="wordmark" href="#top">Still Air</a><a class="header-link" href="#samples">Discovery set</a></header>
+<main id="stage">
+  <section class="hero scene" id="home" aria-labelledby="hero-title">
+    <img class="hero-photo" src="bottle-cutout.png" alt="Amber perfume in a glass bottle with a walnut cap">
+    <div class="hero-ingredients" aria-hidden="true">
+      <img class="hero-ingredient cedar" src="cedar-cutout.png" alt="">
+      <img class="hero-ingredient iris" src="iris-cutout.png" alt="">
+      <img class="hero-ingredient bergamot" src="bergamot-cutout.png" alt="">
+    </div>
+    <div class="bottle-view" aria-hidden="true"></div>
+    <div class="light" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <p class="eyebrow">Independent fragrance studio</p>
+      <h1 id="hero-title"><span>Scent</span> <span>in</span> <em>stillness.</em></h1>
+      <p>Three fragrances built around the quiet character of cedar, iris, and bergamot.</p>
+      <a class="button" href="#collection">Explore the collection</a>
+      <p class="turn-hint" hidden>Scroll to turn the bottle</p>
+    </div>
+  </section>
+  <section class="scene collection" id="collection" aria-labelledby="collection-title">
+    <div class="content">
+      <h2 id="collection-title">The collection</h2>
+      <div class="fragrances">
+        <a href="#notes" data-note-link="cedar"><img src="cedar-cutout.png" alt=""><h3>Dry Cedar</h3><p>Cedar, black tea, and vetiver.</p></a>
+        <a href="#notes" data-note-link="iris"><img src="iris-cutout.png" alt=""><h3>Soft Iris</h3><p>Iris, violet leaf, and pale musk.</p></a>
+        <a href="#notes" data-note-link="bergamot"><img src="bergamot-cutout.png" alt=""><h3>Green Light</h3><p>Bergamot, green cardamom, and petitgrain.</p></a>
+      </div>
+    </div>
+  </section>
+  <section class="scene notes" id="notes" aria-labelledby="notes-title" data-note="cedar">
+    <div class="split content">
+      <div>
+        <h2 id="notes-title">Scent notes</h2>
+        <div class="note-picks" role="group" aria-label="Ingredients">
+          <button type="button" data-note="cedar" aria-pressed="true">Cedar</button>
+          <button type="button" data-note="iris" aria-pressed="false">Iris</button>
+          <button type="button" data-note="bergamot" aria-pressed="false">Bergamot</button>
+        </div>
+        <div class="note-copy" aria-live="polite"><h3>Dry, warm, and woody.</h3><p>Cedar gives Dry Cedar its pencil-shaving edge and a finish that softens into vetiver.</p></div>
+      </div>
+      <div class="note-photos" aria-hidden="true">
+        <img class="current" data-note="cedar" src="cedar-cutout.png" alt="">
+        <img data-note="iris" src="iris-cutout.png" alt="">
+        <img data-note="bergamot" src="bergamot-cutout.png" alt="">
+      </div>
+    </div>
+  </section>
+  <section class="scene atelier" id="atelier" aria-labelledby="atelier-title">
+    <div class="split content">
+      <img class="atelier-photo" src="bottle-cutout.png" alt="Walnut-capped Still Air perfume bottle">
+      <div><h2 id="atelier-title">The atelier</h2><p>Each fragrance begins with one ingredient. We blend around it, then wear the composition over a full day to see what lingers and what disappears.</p><a class="button" href="#notes">Meet the ingredients</a></div>
+    </div>
+  </section>
+  <section class="scene samples" id="samples" aria-labelledby="samples-title">
+    <div class="content sample-copy"><p class="eyebrow">Three 2 mL vials</p><h2 id="samples-title">The discovery set</h2><p>Try Dry Cedar, Soft Iris, and Green Light on different days to see how they develop on your skin.</p><a class="button" href="#collection">Compare the fragrances</a><small>Still Air is a studio concept. Samples are illustrative.</small></div>
+  </section>
+</main>
+<nav class="scene-nav" aria-label="Scenes" hidden>
+  <a href="#top">Home</a><a href="#collection">The Collection</a><a href="#notes">Scent Notes</a><a href="#atelier">The Atelier</a><a href="#samples">Samples</a>
+</nav>
+</body>
+</html>
