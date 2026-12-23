@@ -25,6 +25,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 | Mouthworld | <a href="https://webmotionlab.dev/sites/mouthworld/dist/index.html"><img src="screenshots/mouthworld.jpg" alt="Mouthworld preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/mouthworld/dist/index.html) |
 | Noctilux | <a href="https://webmotionlab.dev/sites/noctilux/dist/index.html"><img src="screenshots/noctilux.jpg" alt="Noctilux preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/noctilux/dist/index.html) |
 | Paper Houses | <a href="https://webmotionlab.dev/sites/paper-houses/dist/index.html"><img src="screenshots/paper-houses.jpg" alt="Paper Houses preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/paper-houses/dist/index.html) |
+| Roofline | <a href="https://webmotionlab.dev/sites/roofline/dist/index.html"><img src="screenshots/roofline.jpg" alt="Roofline preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/roofline/dist/index.html) |
 | Still Object | <a href="https://webmotionlab.dev/still-object/dist/index.html"><img src="screenshots/still-object.jpg" alt="Still Object preview" width="144"></a> | [Demo](https://webmotionlab.dev/still-object/dist/index.html) |
 
 Run `npm ci` and `npm run dev` to open the Vite library. Run `npm run build` to bundle the homepage and all standalone projects into `dist/`, then use `npm run preview` to preview it. Some projects load assets or libraries from external URLs.

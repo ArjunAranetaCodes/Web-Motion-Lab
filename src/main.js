@@ -15,6 +15,7 @@ const projects = [
   ['Jacket Orbit', 'jacket-orbit', 'sites/jacket-orbit/dist/index.html', 'Motion', 'An interactive outerwear study with a scroll-led product reveal.'],
   ['Tidelane Residences', 'tidelane-residences', 'tidelane-residences/index.html', 'Motion', 'A coastal architecture tour with scroll-driven camera moves.'],
   ['Paper Houses', 'paper-houses', 'sites/paper-houses/dist/index.html', '3D & WebGL', 'Folded paper forms lead into a set of architectural scenes.'],
+  ['Roofline', 'roofline', 'sites/roofline/dist/index.html', '3D & WebGL', 'Rotate a miniature city to see rainfall, standing water, and runoff moving toward roof drains.'],
   ['Kinetic Studio', 'kinetic-studio', 'templates/kinetic-studio/index.html', 'Motion', 'A studio homepage built around expressive typography and wave motion.'],
   ['Courtyard House', 'courtyard-house', 'sites/courtyard-house/dist/index.html', '3D & WebGL', 'Explore an architectural plan and its spatial model.'],
   ['Hinge Fold Study', 'hinge-fold-study', 'sites/hinge-fold-study/dist/index.html', '3D & WebGL', 'Four textured planes become a study in folding and light.'],

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101417">
+  <meta name="description" content="Explore how rain collects on flat roofs and how roof drainage moves it away.">
+  <title>Roofline Roofing &amp; Drainage</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="city.js"></script>
+</head>
+<body data-weather="clear">
+  <main class="room">
+    <header class="header"><a href="./" class="brand"><span aria-hidden="true">◉</span> Roofline Roofing &amp; Drainage</a><span class="gesture-guide">Scroll or swipe to explore</span></header>
+    <section class="exhibit" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title"><span>Flat roof</span><br><em>drainage</em></h1>
+        <p>Follow the water from the first rainfall to the roof drain.</p>
+        <button class="assessment" type="button">Roof assessment checklist</button>
+      </div>
+      <div class="scene" aria-label="Miniature city demonstrating rainfall and flat roof drainage" role="img">
+        <canvas class="city" aria-hidden="true"></canvas>
+        <p class="unavailable" hidden>WebGL is required to render the miniature city.</p>
+      </div>
+    </section>
+    <section class="console" aria-label="Roof demonstration controls" hidden>
+      <div class="dial-control">
+        <div class="dial" role="slider" tabindex="0" aria-label="Roof demonstration stage" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0" aria-valuetext="Dry roof">
+          <div class="knob" aria-hidden="true"><span></span></div>
+        </div>
+        <div><div class="control-label">Roof condition</div><strong class="reading" role="status">Dry roof</strong></div>
+      </div>
+      <div class="presets" aria-label="Drainage stages">
+        <button type="button" aria-pressed="true">Dry roof</button>
+        <button type="button" aria-pressed="false">Rain</button>
+        <button type="button" aria-pressed="false">Pooling</button>
+        <button type="button" aria-pressed="false">Drainage</button>
+      </div>
+    </section>
+  </main>
+  <dialog class="assessment-dialog" aria-labelledby="assessment-title">
+    <h2 id="assessment-title">Roof assessment checklist</h2>
+    <p>Gather these details before speaking with a roofing contractor.</p>
+    <ul>
+      <li>Where water gathers and how long it stays after rain.</li>
+      <li>Any overflow, ceiling stains, or leaks you’ve noticed.</li>
+      <li>Photos taken from a safe location and any recent repair records.</li>
+    </ul>
+    <form method="dialog"><button class="assessment" autofocus>Close</button></form>
+  </dialog>
+</body>
+</html>
