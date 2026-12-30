@@ -8,6 +8,8 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Preview | Live demo |
 | --- | --- | --- |
+| Vesper | <img src="screenshots/mechanical-flower.jpg" alt="Vesper" width="144"> | [Demo](https://webmotionlab.dev/sites/mechanical-flower/dist/index.html) |
+| Folded Earth | <img src="screenshots/architectural-pavilion.jpg" alt="Folded Earth" width="144"> | [Demo](https://webmotionlab.dev/sites/architectural-pavilion/dist/index.html) |
 | Flux — Curl Noise | <a href="https://webmotionlab.dev/sites/curl-noise/dist/index.html"><img src="screenshots/curl-noise.jpg" alt="Flux preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/curl-noise/dist/index.html) |
 | Veyra | <a href="https://webmotionlab.dev/sites/veyra/dist/index.html"><img src="screenshots/veyra.jpg" alt="Veyra preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/veyra/dist/index.html) |
 | Ferrule | <a href="https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html"><img src="screenshots/ferrule-fountain-pen.jpg" alt="Ferrule preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/ferrule-fountain-pen/dist/index.html) |

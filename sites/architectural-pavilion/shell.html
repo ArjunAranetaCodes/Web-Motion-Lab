@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folded Earth — AERA Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:600vh;color:#29251e;background:#eeeae1;font:11px Arial,sans-serif;--edge:4.6vw;--rust:#a84921}canvas,main{position:fixed;inset:0;width:100%;height:100%}main{pointer-events:none;background:linear-gradient(transparent 77%,#f6f0e4bb)}
+header,footer,nav,.brand,.stage,.cue,.row{display:flex;align-items:center}header,footer{position:absolute;left:var(--edge);right:var(--edge);justify-content:space-between}header{top:5vh}.brand{font-size:20px;letter-spacing:4px;font-weight:600;gap:12px}.brand svg{width:42px}nav{gap:9px}button{pointer-events:auto;cursor:pointer;background:#ffffff24;border:1px solid #342f2445;color:inherit;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}button:hover,button[aria-pressed=true]{background:#29251e;color:white}svg{width:19px;fill:currentColor}
+article{position:absolute;top:17vh;left:var(--edge)}.small{text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:600}.row{gap:14px;color:var(--rust)}.row:before{content:'';width:38px;height:1px;background:currentColor}h1{font:normal min(7.7vw,12vh)/1 Georgia;letter-spacing:-.065em;margin:14px 0}
+footer{bottom:5vh}.stage{gap:17px}#number{font:italic 38px Georgia;color:var(--rust)}#name{border-left:1px solid #63554380;padding:7px 0 7px 17px}.cue{position:absolute;left:50%;transform:translateX(-50%);gap:10px;white-space:nowrap}.cue svg{width:16px}.track{display:flex;gap:5px;width:22vw}.track button{border:0;border-radius:0;flex:1;padding:0;background:linear-gradient(#453b3159 0 0) center/100% 2px no-repeat;display:block}.track button:after{content:'';display:block;background:var(--rust);height:2px;width:var(--fill,0%)}.track button:hover:after{width:100%}
+@media(max-width:700px){body{--edge:6vw}.brand{font-size:16px}.brand svg{width:34px}article{top:19vh}h1{font-size:15vw}.small{font-size:9px}.cue{bottom:10vh}.track{width:30vw}.stage{gap:10px}#name{padding-left:10px}}
+#description{margin:0;max-width:min(34vw,390px);font:clamp(14px,1.1vw,17px)/1.42 Arial,sans-serif;color:#40372e;text-wrap:pretty}
+.stage{gap:clamp(12px,1.6vw,28px)}
+.cue{left:auto;right:0;transform:none;bottom:36px}
+footer{bottom:3.5vh}
+main{background:linear-gradient(transparent 76%,#f6f0e4ea 97%)}
+@media(max-width:700px) and (orientation:portrait){
+#description{position:absolute;bottom:58px;left:0;max-width:100%;font-size:15px}
+.cue{bottom:135px;right:auto;left:0}
+.stage{gap:10px}
+}
+@media(max-height:520px) and (orientation:landscape){
+footer{bottom:1vh}#description{font-size:12px;max-width:42vw}.cue{bottom:33px}.track{width:18vw}#number{font-size:27px}.stage{gap:8px}
+}
+</style>
+<body><canvas></canvas><main>
+<header><div class="brand"><svg viewBox="0 0 44 32"><path d="M0 31 16 1h5L5 31zm9 0L24 2l19 29h-6L24 11 14 31zm10 0 6-12 7 12z"/></svg>AERA</div>
+<nav><button id="pause" title="Pause motion" aria-label="Pause motion" aria-pressed="false"><svg viewBox="0 0 20 20"><path d="M5 3h3v14H5zm7 0h3v14h-3z"/></svg></button>
+<button id="wire" title="Wireframe" aria-label="Wireframe" aria-pressed="false"><svg viewBox="0 0 20 20" style="fill:none;stroke:currentColor;stroke-width:1.2"><path d="M10 1 18 5.5v9L10 19l-8-4.5v-9zM2 5.5l8 4.6 8-4.6M10 10v9M10 1v9l8 4.5M10 10l-8 4.5"/></svg></button></nav></header>
+<article><div class="small row">Pavilion study &nbsp; / &nbsp; 03</div><h1>Folded Earth</h1></article>
+<footer><div class="stage" aria-live="polite" aria-atomic="true"><span id="number">01</span><span id="name" class="small">Terrain</span><p id="description"></p></div>
+<div class="cue small"><svg viewBox="0 0 16 24" style="fill:none;stroke:currentColor;stroke-width:1.4"><path d="M8 1v21m-6-6 6 6 6-6"/></svg><span>Scroll to unfold</span></div><div class="track"></div></footer></main>
+<!--scene-->
+
