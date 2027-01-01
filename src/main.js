@@ -5,6 +5,7 @@ import './hero-warp.js';
 inject();
 
 const projects = [
+  ['LUMEN', 'lumen', 'sites/lumen/dist/index.html', '3D & WebGL', 'Explore a digital camera lens in motion and choose from three finishes.'],
   ['Vesper', 'mechanical-flower', 'sites/mechanical-flower/dist/index.html', '3D & WebGL', 'Scroll to unfold 27 titanium petals around a luminous core.'],
   ['Folded Earth', 'architectural-pavilion', 'sites/architectural-pavilion/dist/index.html', '3D & WebGL', 'Watch 204 timber ribs rise and curve into a pavilion.'],
   ['Flux — Curl Noise', 'curl-noise', 'sites/curl-noise/dist/index.html', '3D & WebGL', 'Bend luminous strands with your cursor and tune the speed and turbulence of three flow fields.'],

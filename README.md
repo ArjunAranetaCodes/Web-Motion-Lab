@@ -8,6 +8,7 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Preview | Live demo |
 | --- | --- | --- |
+| LUMEN | <img src="screenshots/lumen.jpg" alt="LUMEN" width="144"> | [Demo](https://webmotionlab.dev/sites/lumen/dist/index.html) |
 | Vesper | <img src="screenshots/mechanical-flower.jpg" alt="Vesper" width="144"> | [Demo](https://webmotionlab.dev/sites/mechanical-flower/dist/index.html) |
 | Folded Earth | <img src="screenshots/architectural-pavilion.jpg" alt="Folded Earth" width="144"> | [Demo](https://webmotionlab.dev/sites/architectural-pavilion/dist/index.html) |
 | Flux — Curl Noise | <a href="https://webmotionlab.dev/sites/curl-noise/dist/index.html"><img src="screenshots/curl-noise.jpg" alt="Flux preview" width="144"></a> | [Demo](https://webmotionlab.dev/sites/curl-noise/dist/index.html) |
