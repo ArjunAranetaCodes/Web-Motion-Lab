@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VYRA® — Flux 01</title></head>
+<body>
+<main>
+<header><button id="home" aria-label="Vyra home"><svg viewBox="0 0 55 33"><path d="M0 3h14l7 17L37 3h16L24 32H13zM19 3h12l-8 9z"/></svg>VYRA<sup>®</sup></button>
+<nav><button data-go="0">Overview</button><button data-go="1">Technology</button><button data-go="5">Customize</button></nav>
+<button id="bag"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3"/></svg>Bag (<span id="count">0</span>)</button></header>
+<h1>FLUX 01</h1><div id="shadow"></div><canvas aria-label="Interactive running shoe. Drag to rotate."></canvas>
+<section id="story"><small></small><h2></h2><p></p></section>
+<div id="colors"></div>
+<footer>
+<div><small id="edition"></small><h3>Flux 01</h3><span id="name"></span></div>
+<div id="pager"><button aria-label="Previous color">←</button><strong>01</strong> / 03 <button aria-label="Next color">→</button></div>
+<div id="buy"><button id="size" aria-expanded="false">US Size ＋</button><button id="add">Add to bag <b>$180</b></button>
+<div id="sizes" hidden><strong>Select US size</strong><div></div></div></div>
+</footer>
+<div id="rail"><button id="explore">↓　 Scroll to explore</button><div><i></i></div><span>01 / 06</span></div>
+</main>
+<dialog><div class="row"><h2>Your bag</h2><button aria-label="Close bag" id="close">×</button></div><article></article><div class="row">Subtotal <strong id="total"></strong></div><button id="back">Continue exploring</button></dialog>
+<script type="module" src="/main.js"></script></body></html>
