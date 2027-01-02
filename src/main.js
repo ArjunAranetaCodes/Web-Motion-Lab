@@ -5,6 +5,8 @@ import './hero-warp.js';
 inject();
 
 const projects = [
+  ['SONORA', 'sonora', 'sites/sonora/dist/index.html', '3D & WebGL', 'Explore folding headphones, reveal the suspended driver and try three finishes.'],
+  ['Forma 65', 'forma-65', 'sites/forma-65/dist/index.html', '3D & WebGL', 'Scroll through the layers of a mechanical keyboard and try three finishes.'],
   ['LUMEN', 'lumen', 'sites/lumen/dist/index.html', '3D & WebGL', 'Explore a digital camera lens in motion and choose from three finishes.'],
   ['Vesper', 'mechanical-flower', 'sites/mechanical-flower/dist/index.html', '3D & WebGL', 'Scroll to unfold 27 titanium petals around a luminous core.'],
   ['Folded Earth', 'architectural-pavilion', 'sites/architectural-pavilion/dist/index.html', '3D & WebGL', 'Watch 204 timber ribs rise and curve into a pavilion.'],

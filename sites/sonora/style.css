@@ -1,0 +1,33 @@
+*{box-sizing:border-box}body{margin:0;height:460vh;font-family:"Inter Variable",sans-serif;color:#25231f;background:#f6f3ed}
+main{position:fixed;inset:0;background:radial-gradient(ellipse at 32% 32%,#fffdf8,transparent 80%),#e7e1d7}
+canvas,header,footer,article{position:absolute}canvas{inset:0;width:100%;height:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+header,footer,nav,button,aside,aside div{display:flex;align-items:center}
+header,footer{left:4.7%;right:4.7%;justify-content:space-between}
+header{top:4.5%;font-size:14px;font-weight:500}
+.logo{font-size:21px;font-weight:750;letter-spacing:.055em;gap:10px}.logo svg{width:37px}
+nav{position:absolute;left:50%;transform:translateX(-50%);gap:3vw}nav button{position:relative;padding:12px 0;opacity:.68}nav button.active,nav button:hover{opacity:1}.active:after{content:"";position:absolute;bottom:1px;width:5px;height:5px;background:#ed5918;border-radius:50%;left:48%}
+.spec{border-radius:40px;padding:0 21px;gap:18px;height:44px;color:white;background:#25231f}.spec span{font-size:21px;font-weight:300}.spec:hover,.next:hover i{background:#da5015;color:white;border-color:transparent}
+article{top:49%;left:7%;transform:translateY(-50%);pointer-events:none}
+small,b,label{font:500 11px/1.4 "Inter Variable";letter-spacing:.13em;text-transform:uppercase}
+small{display:flex;align-items:center;gap:14px}small:before{content:"";width:34px;height:2px;background:#ea5717}
+h1{font-size:10.45vw;font-weight:480;letter-spacing:-.085em;margin: .18em 0 .21em -.06em;line-height:1}sup{font-size:.23em;vertical-align:top;display:inline-block;margin:.47em 0 0 .17em;letter-spacing:0;font-weight:420}
+p{margin:0;font-size:clamp(18px,1.75vw,34px);letter-spacing:-.04em;color:#56534d;line-height:1.45}
+.detail h1{font-size:6.5vw}.detail p{font-size:clamp(16px,1.3vw,24px);max-width:30vw;letter-spacing:-.02em}
+footer{bottom:5.4%}.next,aside{gap:18px}i{font:24px Arial;border:1px solid #928d83;border-radius:50%;width:50px;height:50px;display:grid;place-items:center}
+aside div{gap:13px}aside button{width:26px;height:26px;border-radius:50%;box-shadow:inset 0 1px 4px #0003}aside button[aria-pressed=true]{outline:1px solid;outline-offset:4px}
+dialog{background:#faf7f1;border:0;border-radius:22px;padding:36px;width:min(92%,480px);color:#25231f}dialog::backdrop{background:#231d1766;backdrop-filter:blur(7px)}form{float:right;font-size:27px}h2{font-size:34px;letter-spacing:-.05em;font-weight:500}dl{display:grid;grid-template-columns:auto auto;font-size:14px}dt,dd{margin:0;padding:15px 0;border-top:1px solid #ddd7cc}dd{text-align:right}
+@media(max-aspect-ratio: 9/10){
+header{top:3%}.logo{font-size:17px}.logo svg{width:30px}.spec{height:36px;font-size:13px;padding:0 16px}
+nav{top:48px;gap:0;justify-content:space-between;width:100%;font-size:13px}
+article{top:16%;transform:none;left:6%}h1{font-size:min(19vw,10vh);margin:.13em 0 .14em -.06em}small,b,label{font-size:9px}.detail h1{font-size:min(10vw,5.2vh)}.detail p{max-width:88vw;font-size:15px}br{display:none}
+footer{bottom:4%}aside,.next{gap:10px}i{width:36px;height:36px;font-size:19px}aside button{width:21px;height:21px}aside div{gap:11px}b{max-width:62px;text-align:left}
+}
+@media(max-height:550px){nav{display:none}article{top:46%}small,b,label{font-size:9px}i{width:32px;height:32px}.detail p{font-size:13px}}
+main:before{content:"";position:absolute;left:52%;width:34%;height:7%;bottom:6.4%;background:radial-gradient(ellipse,#4a35242e,transparent 68%);filter:blur(10px)}
+canvas{mask-image:linear-gradient(transparent 0%,#000 14%,#000 85%,transparent 99%)}
+h1{letter-spacing:-.077em}
+@media(max-aspect-ratio:9/10){main:before{left:12%;width:76%;bottom:9%}canvas{mask-image:linear-gradient(transparent 31%,#000 39%,#000 85%,transparent 93%)}}
+@media(max-width:600px) and (max-aspect-ratio:9/10){article{top:max(111px,16%)}}
+main.close canvas{mask-image:linear-gradient(transparent 9%,#000 23%,#000 77%,transparent 91%)}
+@media(max-aspect-ratio:9/10){main.close canvas{mask-image:linear-gradient(transparent 35%,#000 43%,#000 81%,transparent 90%)}}

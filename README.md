@@ -8,6 +8,8 @@ AI-assisted experiments in 3D websites and web animation, including Three.js sce
 
 | Project | Preview | Live demo |
 | --- | --- | --- |
+| SONORA | <img src="screenshots/sonora.jpg" alt="SONORA headphones" width="144"> | [Demo](https://webmotionlab.dev/sites/sonora/dist/index.html) |
+| Forma 65 | <img src="screenshots/forma-65.jpg" alt="Forma 65" width="144"> | [Demo](https://webmotionlab.dev/sites/forma-65/dist/index.html) |
 | LUMEN | <img src="screenshots/lumen.jpg" alt="LUMEN" width="144"> | [Demo](https://webmotionlab.dev/sites/lumen/dist/index.html) |
 | Vesper | <img src="screenshots/mechanical-flower.jpg" alt="Vesper" width="144"> | [Demo](https://webmotionlab.dev/sites/mechanical-flower/dist/index.html) |
 | Folded Earth | <img src="screenshots/architectural-pavilion.jpg" alt="Folded Earth" width="144"> | [Demo](https://webmotionlab.dev/sites/architectural-pavilion/dist/index.html) |
